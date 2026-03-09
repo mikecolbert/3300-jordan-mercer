@@ -73,44 +73,52 @@ build and every revision.
 
 | Role | Hex Code | Usage |
 |---|---|---|
-| Background | #F8F5F0 | Page background |
-| Primary text | #1E293B | Body copy, paragraphs |
-| Accent | #0D9488 | Section headings, links, technical skill tags |
-| Secondary background | #F1F5F9 | Alternate section backgrounds, experience and project cards |
-| Navy | #1B2A4A | Navigation bar, footer, hero background |
-| White | #FFFFFF | Text on dark backgrounds, card surfaces |
+| Background | #FFFFFF | Page background |
+| Primary text | #334155 | Body copy, paragraphs |
+| Heading text | #0F172A | H1, H2 headings |
+| Accent | #2563EB | Tagline, links, CTA button, technical skill tags |
+| Accent hover | #1D4ED8 | Hover state for accent elements |
+| Secondary background | #F8FAFC | Alternate section backgrounds, footer |
+| Alternate section bg | #F1F5F9 | Professional skill tags |
+| Border | #E2E8F0 | Card borders, nav bottom border, footer top border |
+| Muted text | #64748B | Dates, footer text |
+| Card title text | #1E293B | H3 card titles, outcome text |
+| Tag border | #CBD5E1 | Tool tag borders |
+| White | #FFFFFF | Card surfaces, nav background, button text |
 
 **Typography:**
 - Heading font: DM Serif Display — import from Google Fonts
 - Body font: DM Sans — import from Google Fonts
 - Body size: 16px, line height: 1.65
-- H1 (Jordan's name): 52px, font-weight 400 (DM Serif Display), white
-- H2 (section headings): 26px, bold (DM Sans), accent color (#0D9488)
-- H3 (card titles, subsection labels): 18px, bold (DM Sans), navy (#1B2A4A)
+- H1 (Jordan's name): 52px, font-weight 400 (DM Serif Display), dark (#0F172A)
+- H2 (section headings): 26px, bold (DM Sans), dark (#0F172A)
+- H3 (card titles, subsection labels): 18px, bold (DM Sans), dark (#1E293B)
 
 **Layout:**
 - Maximum content width: 820px, centered on the page
-- Navigation: sticky top bar with navy background (#1B2A4A), white text, anchor
-  links to each section (About, Skills, Experience, Projects, Education, Contact);
-  accent color on hover
+- Navigation: sticky top bar with white background, 1px bottom border (#E2E8F0),
+  gray text (#475569), anchor links to each section (About, Skills, Experience,
+  Projects, Education, Contact); accent color (#2563EB) on hover
 - Section spacing: 72px top and bottom padding on each `<section>`
 
 **Component styles:**
 
 *Profile photo:*
 - Circular crop, 180px diameter, positioned left in the hero section
-- Hero section has navy background (#1B2A4A) with white and teal-accented text
+- Hero section has a soft gradient background (light blue to light purple) with
+  dark text and blue-accented tagline
+- 4px white border and subtle shadow on the headshot
 - Alt text: "Jordan Mercer, Business Analytics student at the University of Iowa"
 
 *Skill tags:*
 - Rounded pill badges (border-radius: 999px), 13px font, padding 4px 14px
-- Technical skills: accent color background (#0D9488) with white text
-- Professional skills: secondary background (#F1F5F9) with navy text (#1B2A4A)
-- Tools: white background with a 1px navy border (#1B2A4A) and navy text
+- Technical skills: accent color background (#2563EB) with white text
+- Professional skills: secondary background (#F1F5F9) with dark text (#334155)
+- Tools: white background with a 1px border (#CBD5E1) and dark text (#334155)
 
 *Experience and project cards:*
 - White background (#FFFFFF), 1px border (#E2E8F0), border-radius 10px
-- Padding 24px, subtle box-shadow on hover (0 2px 8px rgba(0,0,0,0.07))
+- Padding 24px, subtle box-shadow on hover (0 4px 12px rgba(0,0,0,0.06))
 - Each experience card shows: company name and role (H3), date range, 2–3
   bullet points of impact, and tools used as skill tags
 - Each project card shows: project title (H3), tools used as skill tags,
@@ -120,10 +128,10 @@ build and every revision.
 - Display as labeled icon-text badges opening in a new tab (`target="_blank"`
   with `rel="noopener noreferrer"`)
 - Include: Email Jordan, Connect on LinkedIn, View on GitHub
-- Accent color border and text (#0D9488), white background, rounded corners
+- Accent color border and text (#2563EB), white background, rounded corners
 
 *Navigation links:*
-- Plain text, white by default, accent color (#0D9488) on hover
+- Plain text, gray (#475569) by default, accent color (#2563EB) on hover
 - No underline by default; underline on focus for keyboard accessibility
 
 **Tone:**

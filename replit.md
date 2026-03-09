@@ -18,7 +18,7 @@ A single-page personal professional landing page for Jordan Mercer, a senior Bus
 
 ## Design
 
-- **Colors:** Background #F8F5F0, text #1E293B, accent #0D9488, navy #1B2A4A, secondary bg #F1F5F9
+- **Colors:** Background #FFFFFF, text #334155, accent #2563EB, headings #0F172A, secondary bg #F8FAFC
 - **Fonts:** DM Serif Display (H1), DM Sans (body, H2, H3)
 - **Layout:** Max-width 820px centered, sticky nav, responsive from 320px+
 
