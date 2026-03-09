@@ -82,8 +82,8 @@ nav a:focus {
 }
 
 .headshot {
-    width: 180px;
-    height: 180px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
     object-fit: cover;
     flex-shrink: 0;
