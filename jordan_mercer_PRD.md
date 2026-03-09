@@ -67,7 +67,7 @@ _"Must" = required for launch. "Should" = strongly preferred but not a blocker._
 
 ### Hero / Above the Fold
 
-- **Must:** Professional headshot stored locally as `images/jordan-mercer.jpg`
+- **Must:** Professional headshot stored locally as `images/jordan_mercer_hawkeye.png`
 - **Must:** Full name — Jordan Mercer, displayed as the page's main heading
 - **Must:** Professional tagline — "Business Analytics Student | Data Visualization | Aspiring Product Manager"
 - **Must:** One-sentence value proposition — "I turn messy data into decisions that actually get made."

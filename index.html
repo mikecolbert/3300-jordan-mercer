@@ -3,9 +3,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello World</title>
+    <title>Jordan Mercer | Business Analytics &amp; Data Visualization</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
-    <h1>Hello World</h1>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-container">
+            <img src="images/jordan_mercer_hawkeye.png" alt="Jordan Mercer, Business Analytics student at the University of Iowa" class="headshot">
+            <div class="hero-text">
+                <h1>Jordan Mercer</h1>
+                <p class="tagline">Business Analytics Student | Data Visualization | Aspiring Product Manager</p>
+                <p class="value-prop">I turn messy data into decisions that actually get made.</p>
+                <a href="#projects" class="cta-button">See My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <div class="container">
+                <h2>About</h2>
+                <p>I am a senior at the University of Iowa, Tippie College of Business, pursuing a B.B.A. in Business Analytics with a concentration in Data Visualization. I expect to graduate in May 2026 and am focused on building a career in product management and business intelligence within healthcare or financial services.</p>
+                <p>Most recently, I interned as a Data Analytics Intern at MedTrack Solutions, where I built dashboards and ran SQL queries that directly supported a client success team serving rural clinics. Outside of work, I volunteer as a data coach with the Iowa Food Bank Network, helping a small nonprofit team use data to get food where it is needed most — that work keeps me grounded in why analytics matters.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <h2>Skills</h2>
+
+                <div class="skill-group">
+                    <h3>Technical</h3>
+                    <div class="skill-tags">
+                        <span class="tag tag-technical">Python (pandas, matplotlib)</span>
+                        <span class="tag tag-technical">SQL</span>
+                        <span class="tag tag-technical">Tableau</span>
+                        <span class="tag tag-technical">Power BI</span>
+                        <span class="tag tag-technical">Excel (advanced)</span>
+                        <span class="tag tag-technical">R (basic)</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Professional</h3>
+                    <div class="skill-tags">
+                        <span class="tag tag-professional">Agile methodology</span>
+                        <span class="tag tag-professional">User story writing</span>
+                        <span class="tag tag-professional">Stakeholder communication</span>
+                        <span class="tag tag-professional">Data storytelling</span>
+                        <span class="tag tag-professional">Requirements documentation</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span class="tag tag-tools">GitHub</span>
+                        <span class="tag tag-tools">VS Code</span>
+                        <span class="tag tag-tools">Jupyter Notebook</span>
+                        <span class="tag tag-tools">Microsoft Office Suite</span>
+                        <span class="tag tag-tools">Google Workspace</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="alt-bg">
+            <div class="container">
+                <h2>Experience</h2>
+
+                <article class="card">
+                    <h3>MedTrack Solutions — Data Analytics Intern</h3>
+                    <p class="date">June 2025 – August 2025</p>
+                    <ul>
+                        <li>Built and maintained Tableau dashboards used daily by a 6-person client success team to monitor product adoption across 40+ rural clinic accounts</li>
+                        <li>Wrote SQL queries to extract and clean usage data from a PostgreSQL database, reducing manual reporting time by approximately 3 hours per week</li>
+                        <li>Presented a data quality audit to the VP of Engineering identifying duplicate patient records affecting 12% of active accounts</li>
+                    </ul>
+                    <div class="skill-tags">
+                        <span class="tag tag-technical">Tableau</span>
+                        <span class="tag tag-technical">SQL (PostgreSQL)</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Iowa Food Bank Network — Data Coach (Volunteer)</h3>
+                    <p class="date">January 2025 – Present</p>
+                    <ul>
+                        <li>Built a Tableau dashboard to visualize weekly food distribution volume across 14 Iowa counties, replacing a shared Excel file used by 8 staff members</li>
+                        <li>Identified three chronically underserved zip codes through distribution pattern analysis, prompting reallocation of two delivery routes</li>
+                        <li>Trained two nonprofit staff members on basic Tableau navigation and filter usage</li>
+                    </ul>
+                    <div class="skill-tags">
+                        <span class="tag tag-technical">Tableau</span>
+                        <span class="tag tag-technical">Excel</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+
+                <article class="card">
+                    <h3>Tippie Enrollment Trend Analysis</h3>
+                    <div class="skill-tags">
+                        <span class="tag tag-technical">Python (pandas)</span>
+                        <span class="tag tag-technical">SQL</span>
+                        <span class="tag tag-tools">PowerPoint</span>
+                    </div>
+                    <p>Led a team of three in analyzing five years of enrollment data for a Database Management course project. Wrote all SQL queries and built visualizations in Python; presented findings to a faculty panel as a mock business intelligence briefing.</p>
+                    <p class="outcome">Received the highest mark in a class of 28 students.</p>
+                    <a href="https://github.com/mikecolbert" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+                </article>
+
+                <article class="card">
+                    <h3>This Landing Page</h3>
+                    <div class="skill-tags">
+                        <span class="tag tag-technical">HTML</span>
+                        <span class="tag tag-technical">CSS</span>
+                        <span class="tag tag-tools">GitHub</span>
+                        <span class="tag tag-tools">Azure</span>
+                    </div>
+                    <p>Designed and built a single-page personal landing page to showcase skills, experience, and project work for recruiters and hiring managers. Developed with an AI-assisted workflow in Replit and deployed to Azure Static Web Apps via GitHub.</p>
+                    <p class="outcome">Live and publicly accessible as a professional complement to my resume.</p>
+                    <a href="https://github.com/mikecolbert" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="education" class="alt-bg">
+            <div class="container">
+                <h2>Education</h2>
+                <article class="card">
+                    <h3>University of Iowa, Tippie College of Business</h3>
+                    <p>B.B.A. in Business Analytics, Data Visualization Concentration</p>
+                    <p>Expected Graduation: May 2026</p>
+                    <p>GPA: 3.7 · Dean's List: Fall 2024, Spring 2025</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <div class="contact-links">
+                    <a href="mailto:jordan-mercer@uiowa.edu" class="contact-badge">Email Jordan</a>
+                    <a href="https://linkedin.com/in/mikecolbert" target="_blank" rel="noopener noreferrer" class="contact-badge">Connect on LinkedIn</a>
+                    <a href="https://github.com/mikecolbert" target="_blank" rel="noopener noreferrer" class="contact-badge">View on GitHub</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Jordan Mercer</p>
+        </div>
+    </footer>
+
 </body>
 </html>
