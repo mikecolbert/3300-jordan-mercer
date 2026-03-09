@@ -5,7 +5,7 @@ A single-page personal professional landing page for Jordan Mercer, a senior Bus
 ## Project Structure
 
 - `index.html` — Main HTML page with all content sections (Hero, About, Skills, Experience, Projects, Education, Contact)
-- `stylesheet.css` — All styles (colors, typography, layout, responsive breakpoints)
+- `css/stylesheet.css` — All styles (colors, typography, layout, responsive breakpoints)
 - `images/jordan_mercer_hawkeye.png` — Headshot/avatar image
 - `jordan_mercer_PRD.md` — Product Requirements Document
 - `jordan_mercer_STANDARDS.md` — Technical and design standards

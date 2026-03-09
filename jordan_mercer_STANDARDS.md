@@ -36,7 +36,7 @@ These rules apply to every file in this project without exception.
 **Languages and versions:**
 - HTML5 — use semantic elements throughout: `<header>`, `<main>`, `<section>`,
   `<article>`, `<footer>`, `<nav>`
-- CSS3 — all styles must be written in `stylesheet.css`; no inline `style=""`
+- CSS3 — all styles must be written in `css/stylesheet.css`; no inline `style=""`
   attributes; no `<style>` tags in any HTML file
 
 **Framework:**
@@ -45,7 +45,7 @@ These rules apply to every file in this project without exception.
 **Architecture:**
 - Static site — no JavaScript, no server-side code, no database, no back-end
 - Single `index.html` file in the project root
-- External stylesheet: `stylesheet.css` in the project root
+- External stylesheet: `css/stylesheet.css` in the `css/` folder
 - All images stored in the `images/` subfolder and referenced by relative path
   (e.g., `src="images/jordan_mercer_hawkeye.png"`) — never link to external image URLs
 - Do not link to or embed the student's resume anywhere on the site
